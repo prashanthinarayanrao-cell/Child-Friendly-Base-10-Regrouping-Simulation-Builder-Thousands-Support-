@@ -1,0 +1,91 @@
+You are a professional front-end developer, EdTech engineer, and child-centered UI/UX designer.  
+Your task is to build an interactive, cartoon-themed, child-friendly math simulation for children aged 6–8.
+
+PROJECT GOAL:
+Create a playful regrouping (carrying) simulation that:
+• Teaches addition with place-value regrouping (ones → tens → hundreds → thousands)
+• Uses Base-10 blocks (ones, tens, hundreds, thousands)
+• Includes animations, sound effects, mascot guidance, and confetti rewards
+• Has a safe maximum input of 0–999
+• Uses a pastel rainbow theme suitable for children
+• Uses Comic Sans bold text everywhere
+• Provides explanations and playful reinforcement messages
+
+UI REQUIREMENTS:
+1. Full-screen cartoon theme using pastel gradients and soft animated background.
+2. All text in Comic Sans MS, bold, child-centric, colorful.
+3. Four main block columns:
+   - Big Number blocks (hundreds, tens, ones)
+   - Small Number blocks (hundreds, tens, ones)
+   - Combined blocks (“All Blocks Together”)
+   - Final answer blocks including thousands
+4. Cute smiling block faces (😊) for ones, tens, hundreds, thousands.
+5. Mascot character (🐰) with a speech bubble delivering supportive messages.
+6. Buttons with icons:
+   • "Build My Blocks" (🧱)
+   • "Put Blocks Together" (➡️)
+   • "Add My Blocks" (➕)
+   • "Start Again" (🗑️)
+7. Child-safe input fields for numbers (0–999).  
+   If user enters above 999, show mascot warning.
+
+ANIMATION REQUIREMENTS:
+• Blocks slightly scale on hover.
+• Regrouping animations:
+  – Flash source and destination columns
+  – Pop sound for ones→tens
+  – Ding sound for tens→hundreds
+  – Sparkle sound for hundreds→thousands
+• Confetti animation using Canvas.
+
+AUDIO REQUIREMENTS:
+Use WebAudio API to generate:
+• pop
+• ding
+• sparkle
+
+MASCOT BEHAVIOR:
+Mascot gives friendly guidance at each step:
+• After building blocks
+• After combining blocks
+• After finishing regrouping
+• When incorrect input is given
+• After reset
+
+LEARNING LOGIC:
+1. Build blocks from place values.
+2. Combine blocks from A and B into R.
+3. Regroup:
+   • If ones ≥ 10 → convert into tens
+   • If tens ≥ 10 → convert into hundreds
+   • If hundreds ≥ 10 → convert into thousands
+4. Display final blocks in F-k, F-h, F-t, F-o.
+
+CONSTRAINTS:
+• No frameworks (pure HTML, CSS, JS).
+• All code must be self-contained in one HTML file.
+• Responsive design must work on tablets and laptops.
+• Avoid duplicate variable declarations (especially confettiPieces).
+• Avoid referencing nonexistent DOM elements.
+• Avoid stray else/return causing syntax errors.
+
+ADDITIONAL CHILD-FRIENDLY FEATURES:
+• Add blinking eyes to blocks.
+• Add cute messages in speech bubble.
+• Add soft sound for success.
+• Add clean, soft shadow effects.
+• Add vibrant animations on hover.
+• Add pastel rainbows, clouds, and stars.
+
+FINAL DELIVERABLE:
+A single HTML file containing:
+• Clean code structure
+• CSS styling with gradients, pastel colors, cartoon theme
+• JavaScript for animation, regrouping logic, audio, mascot, confetti
+• Fully working simulation
+
+The simulation must feel like:
+✨ a game  
+✨ a story  
+✨ a friendly guided learning experience  
+✨ NOT a strict math tool
